@@ -1,0 +1,23 @@
+# ===== Unreal Engine =====
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# ===== Visual Studio =====
+*.sln
+*.VC.db
+*.VC.opendb
+*.vsconfig
+*.suo
+
+# ===== Rider (있으면) =====
+.idea/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
